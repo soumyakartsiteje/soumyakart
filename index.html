@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunrise Public School</title>
+<meta name="claude:search" content="Multi-page traditional Indian school website template for Sunrise Public School, with a separate page for each menu tab (school, academics, admission, facilities, faculty, courses, download, TC status, gallery, contact): announcement bar, maroon header with quick links, green menu, sidebar notices, admission banner, about and principal’s desk, notice board and events, photo gallery, toppers, useful links, facilities, enquiry form and dark footer. Placeholder details to replace.">
+<meta name="theme-color" content="#843829">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Nunito+Sans:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f3eeee;--surface:#fff;--ink:#2a1f1d;--muted:#5d4f4c;--line:#ddd2d0;--maroon:#843829;--red:#c0432a;--mustard:#d9a23a;--green:#5d8a28;--orange:#d9732b;--navy:#1c2f7a;--slate:#575757;
+--s:'Lora',Georgia,serif;--u:'Nunito Sans',system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1413;--surface:#241b1a;--ink:#f3e9e7;--muted:#c4b2ae;--line:#40312f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1a1413;--surface:#241b1a;--ink:#f3e9e7;--muted:#c4b2ae;--line:#40312f;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--u)}
+h1,h2,h3{font-family:var(--s);margin:0;line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--navy);outline-offset:2px;box-shadow:0 0 0 5px #fff}
+.w{max-width:1200px;margin:0 auto;padding:0 16px}
+.top{background:var(--mustard);color:#2a1f1d;font-size:.92rem;font-weight:600}
+.top .w{display:flex;gap:10px 28px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.top ul{display:flex;gap:6px 28px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.top a{text-decoration:none}
+.head{background:var(--maroon);color:#fff}
+.head .w{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding-top:20px;padding-bottom:20px}
+.head svg{width:104px;height:auto}
+.name{font:700 clamp(1.8rem,4.6vw,3.4rem)/1.05 var(--s);letter-spacing:.04em}
+.aff{background:var(--red);padding:3px 10px;margin:10px 0 8px;font-weight:600;font-size:.95rem;display:inline-block}
+.head address{font-style:normal;font-size:.95rem;opacity:.95}
+.ql{display:flex;flex-wrap:wrap;gap:10px;max-width:430px;justify-content:flex-end}
+.ql a{background:#fff;color:#2a1f1d;text-decoration:none;font-weight:700;font-size:.8rem;text-transform:uppercase;padding:9px 12px;border-radius:6px;position:relative}
+.ql a:hover{background:var(--mustard)}
+.ql i{position:absolute;top:-8px;right:-6px;background:var(--red);color:#fff;font:800 .6rem var(--u);padding:2px 5px;border-radius:8px}
+nav{background:var(--green)}
+nav ul{display:flex;flex-wrap:wrap;gap:0 12px;list-style:none;margin:0 auto;padding:0 12px;max-width:1200px;justify-content:center}
+nav a{display:block;color:#fff;text-decoration:none;font:700 .78rem var(--s);letter-spacing:.02em;text-transform:uppercase;padding:11px 5px;white-space:nowrap;text-shadow:0 1px 0 rgba(0,0,0,.35)}
+nav a:hover{text-decoration:underline}
+.main{display:grid;grid-template-columns:290px 1fr;gap:0;max-width:1200px;margin:0 auto}
+aside{background:var(--surface);padding:16px;border-right:1px solid var(--line)}
+.sb{display:block;background:var(--orange);color:#fff;text-decoration:none;font:600 1.05rem var(--s);padding:14px 16px;border-radius:10px;margin-bottom:12px}
+.sb:hover{filter:brightness(1.1)}
+.sb.cal{background:var(--slate)}
+aside h2{font-size:1.1rem;margin:20px 0 4px;color:var(--maroon)}
+aside ul{list-style:none;margin:0;padding:0}
+aside li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:.95rem}
+.d{flex:none;width:46px;height:46px;background:var(--green);color:#fff;text-align:center;font:700 .8rem/1.15 var(--s);padding-top:6px}
+.d b{display:block;font-size:1.05rem}
+.ban{background:linear-gradient(#8fc7ee,#e6f3fb 60%);text-align:center;padding:18px 16px 22px;overflow:hidden}
+.rib{background:var(--navy);color:#fff;font:800 clamp(1.5rem,5vw,3rem)/1.1 var(--u);padding:10px 14px;border-radius:6px;max-width:760px;margin:0 auto}
+.sub{background:#ffd93b;color:var(--navy);font:800 clamp(1rem,2.6vw,1.5rem) var(--u);border-radius:30px;padding:4px 18px;display:inline-block;margin-top:8px}
+.red{background:var(--red);color:#fff;font:700 clamp(.85rem,2vw,1.15rem) var(--u);padding:5px 14px;border-radius:4px;max-width:520px;margin:8px auto 0}
+.ban svg{display:block;width:100%;max-width:680px;height:auto;margin:10px auto 0}
+.pill{background:var(--navy);color:#fff;font:800 clamp(.95rem,2.4vw,1.4rem) var(--u);display:inline-block;padding:6px 22px;border-radius:30px;margin-top:-14px;position:relative}
+.big{background:var(--navy);color:#fff;font:800 clamp(.9rem,2.3vw,1.3rem) var(--u);max-width:600px;margin:10px auto 0;padding:10px 14px;border-radius:30px 30px 0 0}
+.big em{display:block;color:#ffd93b;font:800 clamp(1.6rem,5vw,3rem)/1.05 var(--u);font-style:normal}
+.reg{background:var(--red);color:#fff;font:800 clamp(.85rem,2.2vw,1.2rem) var(--u);max-width:540px;margin:0 auto;padding:8px 14px 12px}
+.reg em{display:block;color:#ffd93b;font:800 clamp(1.8rem,5.5vw,3.2rem)/1 var(--u);font-style:normal}
+section{padding:44px 0}
+section h2{font-size:clamp(1.6rem,3.6vw,2.1rem);color:var(--maroon);margin-bottom:10px}
+.alt{background:var(--surface)}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:36px}
+.two p{margin:0 0 14px;max-width:62ch}
+.msg{background:var(--bg);border-left:6px solid var(--mustard);padding:18px 20px}
+.msg p{margin:0 0 8px;font-family:var(--s)}
+.fac{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;list-style:none;margin:20px 0 0;padding:0}
+.fac li{background:var(--bg);border-top:5px solid var(--green);padding:16px 18px}
+.fac li:nth-child(3n+2){border-color:var(--orange)}
+.fac li:nth-child(3n){border-color:var(--navy)}
+.fac h3{font-size:1.1rem;margin-bottom:4px}
+.fac p{margin:0;color:var(--muted);font-size:.95rem}
+label{display:block;font-weight:700;margin-bottom:12px}
+input,select,textarea{display:block;width:100%;margin-top:5px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
+textarea{min-height:90px;resize:vertical}
+.btn{background:var(--orange);color:#fff;border:0;border-radius:8px;padding:12px 24px;font:700 1rem var(--s);cursor:pointer}
+#ok{font-weight:700;margin:12px 0 0;color:var(--green)}
+footer{background:var(--maroon);color:#fff;padding:22px 0;font-size:.95rem}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tick{display:flex;flex-wrap:wrap;margin:22px -16px -22px;text-align:left;font-size:.92rem;font-weight:600}.tick span{background:#1d1d1d;color:#fff;padding:9px 16px;flex:1 1 280px}.tick a{background:var(--green);color:#fff;padding:9px 16px;text-decoration:none}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}.cols p{margin:0 0 14px;max-width:62ch}
+.hd{font:500 1.2rem var(--s);text-transform:uppercase;padding-bottom:8px;border-bottom:2px solid var(--green);margin-bottom:16px}
+.pr{display:flex;gap:16px;align-items:flex-start;margin-bottom:12px}
+.ph{flex:none;width:104px;height:104px;background:var(--line);display:grid;place-items:center;color:var(--muted);font-size:.8rem;text-align:center}
+.red-s{background:linear-gradient(#b3331f,#8a2415);color:#fff;padding:36px 0 44px}.red-s .hd{border-color:#f4c542}.red-s ul{list-style:none;margin:0;padding:0}.red-s li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.35)}.red-s li:last-child{border:0}.ev{display:flex;gap:14px;align-items:center}.ev .ph{width:120px;height:68px;background:rgba(255,255,255,.2);color:#fff}
+.gal{background:var(--green);color:#fff;padding:36px 0 44px}.gal .hd{border-color:#fff}.ga{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.ga div{aspect-ratio:4/3;background:rgba(255,255,255,.25);display:grid;place-items:center;font-size:.85rem}
+.top6{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center;font-size:.85rem}.top6>div{background:#fff;color:#2a1f1d;padding:10px;border-radius:4px}.top6 .ph{margin:0 auto 6px;width:72px;height:72px;border-radius:50%}.top6 b{display:block}
+.ul{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ul a{display:block;text-align:center;text-decoration:none;font-weight:600;padding:16px 10px;color:#fff;background:#d6404b}.ul a.y{background:#e0c41c;color:#2a1f1d}.ul small{display:block;font-weight:400}
+.ft{background:#3d4547;color:#e9eceb;padding:34px 0 24px;font-size:.95rem}.ft .w{display:grid;grid-template-columns:1.6fr 1.3fr 1fr;gap:30px}.ft h3{font:500 1.05rem var(--s);color:#c5e063;border-bottom:2px solid #8fc43a;padding-bottom:6px;margin-bottom:12px}.ft ul{list-style:none;margin:0;padding:0;columns:2;column-gap:20px}.ft li{padding:5px 0;border-bottom:1px solid rgba(255,255,255,.2);break-inside:avoid}.ft address{font-style:normal;line-height:1.8}.soc{display:flex;gap:8px;margin-bottom:12px}.soc a{width:46px;height:46px;background:#8fc43a;color:#2a1f1d;display:grid;place-items:center;font-weight:800;text-decoration:none}
+.fl{position:fixed;right:0;z-index:5;border-radius:24px 0 0 24px;padding:8px 14px;font-weight:700;font-size:.85rem;text-decoration:none;color:#fff;border:2px solid #fff;border-right:0}.fl.s{top:34%;background:var(--orange)}.fl.a{top:42%;background:#2d6fd4}.fl.t{top:50%;background:#2f7d5b}
+.tp{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5;width:44px;height:44px;border-radius:50%;background:var(--mustard);color:#2a1f1d;display:grid;place-items:center;text-decoration:none;font-weight:800}
+[hidden]{display:none!important}.lmb{background:#b3331f;color:#fff;text-align:center;padding:8px 12px;font-weight:700;font-size:.9rem}a.name{display:block;text-decoration:none;color:inherit}a.btn{display:inline-block;text-decoration:none}nav a[aria-current]{background:rgba(0,0,0,.2)}.pt{background:var(--maroon);color:#fff;padding:22px 0}.pt h1{font-size:clamp(1.6rem,4vw,2.3rem)}.pg{padding:36px 0}.pg p{max-width:62ch;margin:0 0 18px}
+.af{max-width:760px;margin:0 auto}.pgs{display:flex;list-style:none;margin:0 0 24px;padding:0;gap:6px}.pgs li{flex:1;text-align:center;font-size:.78rem;font-weight:600;color:var(--muted);border-top:5px solid var(--line);padding-top:6px}.pgs li.on{border-color:var(--orange);color:var(--ink)}.pgs li.dn{border-color:var(--green);color:var(--ink)}
+.stp{display:none}.stp.on{display:block}.stp h2{font-size:1.4rem;margin-bottom:14px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+[aria-invalid=true]{border-color:#d6404b!important;border-width:2px!important}.nb{display:flex;justify-content:space-between;gap:12px;margin-top:18px}.btn.g{background:transparent;color:var(--ink);border:2px solid var(--ink)}#ae{color:#d6404b;font-weight:700;min-height:1.5em;margin:10px 0 0}
+.sm{background:var(--surface);border-left:6px solid var(--green);padding:14px 18px;margin-bottom:16px}.sm dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}.sm dt{font-weight:700}.sm dd{margin:0;overflow-wrap:anywhere}.ck label{font-weight:400;display:flex;gap:10px;align-items:flex-start}.ck input{width:auto;margin:6px 0 0}
+.lg{max-width:420px}.lg .btn{width:100%}.le{color:#d6404b;font-weight:700;min-height:1.5em;margin:10px 0 0}.dm{color:var(--muted);font-size:.9rem;margin:6px 0 0}
+.cd{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0 24px}.cd div{background:var(--surface);border-top:5px solid var(--orange);padding:14px;font:700 1.2rem var(--s)}.cd b{display:block;color:var(--muted);font:400 .85rem var(--u)}
+table{border-collapse:collapse;width:100%;background:var(--surface)}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}th{background:var(--maroon);color:#fff}
+@media (max-width:520px){.g2{grid-template-columns:1fr}.pgs li{font-size:.68rem}}
+@media (max-width:520px){.top6{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){.cols,.ft .w{grid-template-columns:1fr}}
+@media (max-width:520px){.ul{grid-template-columns:1fr}.ft ul{columns:1}.fl{font-size:.75rem;padding:6px 10px}}
+@media (max-width:900px){.head .w{grid-template-columns:auto 1fr}.ql{grid-column:1/-1;justify-content:flex-start;max-width:none}.main{grid-template-columns:1fr}aside{border-right:0}.two{grid-template-columns:1fr}.fac{grid-template-columns:1fr 1fr}nav ul{justify-content:center}}
+@media (max-width:520px){.head svg{width:72px}.fac{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:600px){
+body{padding-bottom:46px}
+.fl{top:auto!important;bottom:env(safe-area-inset-bottom,0px);right:auto;width:33.34%;border:0;border-radius:0;text-align:center;padding:13px 4px;font-size:.78rem}
+.fl.s{left:0}.fl.a{left:33.34%}.fl.t{left:66.68%}
+.tp{bottom:calc(58px + env(safe-area-inset-bottom,0px))}
+.top .w{font-size:.82rem}.head .w{gap:14px}.name{letter-spacing:.01em}
+}
+.nvb{position:fixed;left:0;right:0;top:0;z-index:30;background:#1c2f7a;color:#fff;text-align:center;padding:calc(10px + env(safe-area-inset-top,0px)) 12px 10px;font-weight:700;font-size:.92rem}.nvb .btn{padding:6px 14px;margin-left:10px;font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="nvb" id="nv" hidden>A new version of this website is ready. <button class="btn" type="button" onclick="location.reload()">Update now</button></div>
+<div class="lmb" id="lm" hidden>Demo mode: no server is connected, so data stays in this browser only and the school does not receive it. The first admin login you type is saved on this device.</div>
+<div class="top"><div class="w">
+<a href="tel:0000000000">Call 00000 00000 (7:30 am to 3:00 pm)</a>
+<ul><li>Registration open for Class 11 Science and Commerce</li><li>Requirement of bus driver</li></ul>
+<a href="#contact">Parent login</a>
+</div></div>
+
+<header class="head"><div class="w">
+<svg viewBox="0 0 100 110" role="img" aria-label="School emblem"><path d="M50 4 94 22v36c0 26-20 40-44 48C26 98 6 84 6 58V22z" fill="#f4c542" stroke="#fff" stroke-width="4"/><circle cx="50" cy="48" r="20" fill="#c0432a"/><path d="M50 30v36M34 40h32" stroke="#fff" stroke-width="5"/></svg>
+<div>
+<a class="name" href="#home">SUNRISE PUBLIC SCHOOL</a>
+<div class="aff">Affiliated to CBSE 10+2 · School code: 00000</div>
+<address>Affiliation no. 0000000<br>Sector 0, Your Locality, City – 000000 (State)</address>
+</div>
+<div class="ql">
+<a href="#download-center">Student report</a><a href="#download-center">Download prospectus<i>NEW</i></a>
+<a href="#download-center">Exam datesheet</a><a href="#download-center">Book list</a><a href="#download-center">Online fee payment</a>
+</div>
+</div></header>
+
+<nav aria-label="Main"><ul>
+<li><a href="#home">Home</a></li><li><a href="#school">The school</a></li><li><a href="#academics">Academics</a></li><li><a href="#admission">Admission</a></li><li><a href="#facilities">Facilities</a></li><li><a href="#faculty">Faculty</a></li><li><a href="#courses">Courses</a></li><li><a href="#download-center">Download</a></li><li><a href="#tc-status">TC status</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact us</a></li>
+</ul></nav>
+
+<main>
+<div class="pt" data-v="school academics admission facilities faculty courses download-center tc-status gallery contact online-admission student-login admin-login student-dashboard admin-dashboard staff-login documents"><div class="w"><h1 id="pt"></h1></div></div>
+<div class="main" data-v="home">
+<aside>
+<a class="sb" href="#online-admission">Online admission form</a>
+<a class="sb" href="#contact">Enquiry form</a>
+<a class="sb" href="#school">Alumni</a>
+<a class="sb cal" href="#download-center">School calendar</a>
+<h2>Notices</h2>
+<ul>
+<li><div class="d"><b>12</b>OCT</div><div>Requirement of driver and aaya didi</div></li>
+<li><div class="d"><b>17</b>JUL</div><div>Requirement of PHE teacher</div></li>
+<li><div class="d"><b>10</b>JAN</div><div>Annual sports day. Parents are welcome from 9 am.</div></li>
+<li><div class="d"><b>24</b>JAN</div><div>Parent–teacher meeting for Classes 6 to 12.</div></li>
+</ul>
+</aside>
+<div class="ban">
+<div class="rib">SUNRISE PUBLIC SCHOOL</div>
+<div class="sub">Sector 0, Your City</div>
+<div class="red">Affiliated to CBSE 10+2, New Delhi</div>
+<svg viewBox="0 0 680 190" role="img" aria-label="School building"><defs><pattern id="w" width="34" height="46" patternUnits="userSpaceOnUse"><rect width="34" height="46" fill="#f1e4e2"/><rect x="6" y="8" width="22" height="26" fill="#6b8fb5"/><rect x="0" y="40" width="34" height="6" fill="#c0432a"/></pattern></defs><rect x="60" y="30" width="560" height="140" fill="url(#w)"/><rect x="290" y="6" width="100" height="164" fill="#e4d2cf"/><rect x="316" y="110" width="48" height="60" fill="#843829"/><path d="M40 30h600l-20-14H60z" fill="#c0432a"/><rect y="170" width="680" height="20" fill="#5fa04a"/><g fill="#3f8a3a"><circle cx="30" cy="130" r="42"/><circle cx="650" cy="130" r="42"/></g></svg>
+<div class="pill">SESSION: 2027–2028</div>
+<div class="big">ADMISSION STARTS FROM<em>CLASS KG TO CLASS 9</em></div>
+<div class="reg">REGISTRATION OPEN FOR<em>CLASS 11</em>SCIENCE &amp; COMMERCE</div>
+<div class="tick"><span>HAPPY BIRTHDAY: Student Name, Class KG, Section A</span><a href="#download-center">Download yearly calendar</a><a href="#download-center">Download fee structure</a></div>
+</div>
+</div>
+
+<section id="school" class="alt" data-v="home school"><div class="w cols">
+<div>
+<div class="hd">About the school</div>
+<p>We are a CBSE school that teaches from KG to Class 12. Our classes are small, our teachers know every child, and each day mixes study, sport, art and reading.</p>
+<p>Students learn Hindi, English and Sanskrit alongside science, commerce and computers. Replace this text with your school’s own story.</p>
+</div>
+<div><div class="hd">Principal’s desk</div><div class="pr"><div class="ph">Photo</div><div><b>Name of Principal</b><br><small>Principal, Sunrise Public School</small></div></div><p>Education is more than passing on information. It is the all-round growth of a child: mind, character and body. Our school is open to every child, without any difference of caste, creed or gender, and our teachers act as mentors who guide each student.</p></div>
+</div></section>
+
+<section class="red-s" data-v="home"><div class="w cols">
+<div><div class="hd">Notice board</div><ul><li>Requirement of PHE teacher</li><li>Requirement of driver and aaya didi</li><li>Registration open for Class 11 Science and Commerce</li></ul></div>
+<div><div class="hd">Events</div><ul><li class="ev"><div class="ph">Photo</div>Annual sports day</li><li class="ev"><div class="ph">Photo</div>Art and craft competition</li><li class="ev"><div class="ph">Photo</div>Science exhibition</li></ul></div>
+</div></section>
+
+<section id="gallery" class="gal" data-v="home gallery"><div class="w cols">
+<div><div class="hd">Photo gallery</div><div class="ga"><div>Photo 1</div><div>Photo 2</div><div>Photo 3</div><div>Photo 4</div><div>Photo 5</div><div>Photo 6</div></div></div>
+<div><div class="hd">Brilliant performance</div><div class="top6">
+<div><div class="ph">Photo</div><b>Student name</b>JEE Main, 98%</div><div><div class="ph">Photo</div><b>Student name</b>JEE Main, 96%</div><div><div class="ph">Photo</div><b>Student name</b>JEE Main, 95%</div>
+<div><div class="ph">Photo</div><b>Student name</b>Class X, 96%</div><div><div class="ph">Photo</div><b>Student name</b>Class X, 95%</div><div><div class="ph">Photo</div><b>Student name</b>Class X, 92%</div>
+</div></div>
+</div></section>
+
+<section class="alt" data-v="home"><div class="w cols">
+<div><div class="hd">Parents speak</div><p>“Our child looks forward to school every day. The teachers are patient and always reachable.”</p><p><b>Parent name</b>, Class 5</p></div>
+<div><div class="hd">Useful links</div><div class="ul"><a href="https://www.cbse.gov.in" target="_blank" rel="noopener">CBSE<small>Official website</small></a><a class="y" href="#download-center">Download fee structure<small>Download now</small></a><a href="#download-center">Pay fee online<small>Anytime</small></a><a class="y" href="#online-admission">Online admission<small>Apply online</small></a></div></div>
+</div></section>
+
+<section class="pg" data-v="academics"><div class="w"><p>Classes run from KG to Class 12 under the CBSE curriculum.</p><ul class="fac">
+<li><h3>Pre-primary</h3><p>KG. Play-based learning, rhymes, letters and numbers.</p></li>
+<li><h3>Primary</h3><p>Classes 1 to 5. Reading, maths, EVS, Hindi and English.</p></li>
+<li><h3>Middle</h3><p>Classes 6 to 8. Science, social science, Sanskrit and computers.</p></li>
+<li><h3>Secondary</h3><p>Classes 9 and 10. Board exam preparation with regular tests.</p></li>
+<li><h3>Senior secondary</h3><p>Classes 11 and 12 in Science and Commerce.</p></li>
+<li><h3>Beyond books</h3><p>Sports, yoga, art, music and weekly clubs.</p></li>
+</ul></div></section>
+
+<section class="pg" data-v="admission"><div class="w"><p>Admissions are open for session 2027–2028, from KG to Class 9 and for Class 11 Science and Commerce.</p><ul class="fac">
+<li><h3>1. Collect the form</h3><p>Fill the online form or take it from the office.</p></li>
+<li><h3>2. Submit documents</h3><p>Birth certificate, previous report card and two photographs.</p></li>
+<li><h3>3. Meet the teachers</h3><p>A short, friendly interaction with the child.</p></li>
+<li><h3>4. Confirm the seat</h3><p>Pay the admission fee and collect the joining kit.</p></li>
+</ul><p style="margin-top:22px"><a class="btn" href="#online-admission">Apply online</a> <a class="btn" href="#download-center">Download prospectus</a></p></div></section>
+
+<section class="pg" data-v="faculty"><div class="w"><div class="top6">
+<div><div class="ph">Photo</div><b>Teacher name</b>Subject, qualification</div><div><div class="ph">Photo</div><b>Teacher name</b>Subject, qualification</div><div><div class="ph">Photo</div><b>Teacher name</b>Subject, qualification</div>
+<div><div class="ph">Photo</div><b>Teacher name</b>Subject, qualification</div><div><div class="ph">Photo</div><b>Teacher name</b>Subject, qualification</div><div><div class="ph">Photo</div><b>Teacher name</b>Subject, qualification</div>
+</div></div></section>
+
+<section class="pg" data-v="courses"><div class="w"><p>Subject choices for Classes 11 and 12.</p><ul class="fac">
+<li><h3>Science</h3><p>Physics, Chemistry, Mathematics or Biology, English and Computer Science or Physical Education.</p></li>
+<li><h3>Commerce</h3><p>Accountancy, Business Studies, Economics, English and Mathematics or Informatics Practices.</p></li>
+<li><h3>Guidance</h3><p>Career counselling and preparation classes for JEE, NEET and CUET.</p></li>
+</ul></div></section>
+
+<section class="pg" data-v="download-center"><div class="w"><p>Replace these links with your own PDF files.</p><div class="ul">
+<a href="#download-center">Prospectus<small>Download now</small></a><a class="y" href="#download-center">Fee structure<small>Download now</small></a>
+<a href="#download-center">Exam datesheet<small>Download now</small></a><a class="y" href="#download-center">Book list<small>Download now</small></a>
+<a href="#download-center">School calendar<small>Download now</small></a><a class="y" href="#download-center">Rules and regulations<small>Download now</small></a>
+</div></div></section>
+
+<section class="pg" data-v="tc-status"><div class="w"><p>Enter the details to check the status of a transfer certificate.</p><form id="tf" novalidate style="max-width:420px"><label>Admission number<input id="an"></label><label>Class<input id="cl"></label><button class="btn" type="submit">Check status</button><p id="tr" role="status" style="font-weight:700;margin-top:12px"></p></form></div></section>
+
+<section class="pg" data-v="online-admission"><div class="w">
+<form class="af" id="af" novalidate>
+<ol class="pgs" id="pgs"><li>Student</li><li>Parents</li><li>Address</li><li>School</li><li>Review</li></ol>
+<div class="stp"><h2>Student details</h2><div class="g2">
+<label>Student’s full name<input id="sname" required></label>
+<label>Date of birth<input id="dob" type="date" required></label>
+<label>Gender<select id="gen" required><option value="">Select</option><option>Girl</option><option>Boy</option><option>Other</option></select></label>
+<label>Class applying for<select id="cls" required></select></label>
+</div><label id="stw" hidden>Stream for Class 11<select id="str"><option value="">Select</option><option>Science</option><option>Commerce</option></select></label></div>
+<div class="stp"><h2>Parents’ details</h2><div class="g2">
+<label>Father’s name<input id="fn" required></label><label>Mother’s name<input id="mn" required></label>
+<label>Mobile number<input id="ph" type="tel" inputmode="numeric" required></label><label>Email (optional)<input id="em" type="email"></label>
+</div></div>
+<div class="stp"><h2>Home address</h2><label>Address<textarea id="ad" required></textarea></label><div class="g2"><label>City<input id="ct" required></label><label>PIN code<input id="pn" inputmode="numeric" required></label><label>State<input id="stt" required></label></div></div>
+<div class="stp"><h2>Previous school and documents</h2><div class="g2"><label>Previous school (if any)<input id="ps"></label><label>Last class and percentage<input id="pp"></label></div>
+<p>Keep these documents ready. Tick the ones you have.</p><div class="ck"><label><input type="checkbox" name="doc" value="Birth certificate"> Birth certificate</label><label><input type="checkbox" name="doc" value="Previous report card"> Previous report card</label><label><input type="checkbox" name="doc" value="Two photographs"> Two photographs</label><label><input type="checkbox" name="doc" value="Address proof"> Address proof</label></div></div>
+<div class="stp"><h2>Review and submit</h2><div class="sm"><dl id="sum"></dl></div><div class="ck"><label><input type="checkbox" id="dc" required> I confirm that the details above are correct.</label></div></div>
+<p id="ae" role="alert"></p>
+<div class="nb"><button type="button" class="btn g" id="bk">Back</button><button type="button" class="btn" id="nx">Next</button></div>
+</form>
+<div id="done" hidden><h2>Application received</h2><p>Your application number is <b id="no"></b>. Please keep this number for future reference.</p><p id="dmn" hidden><b>Demo mode:</b> this was saved only in this browser. The school has not received it.</p><a class="btn" href="#home">Back to home</a></div>
+</div></section>
+
+<section class="pg" data-v="student-login"><div class="w"><form class="lg" id="sl" novalidate><p>Log in with your admission number and password.</p>
+<label>Admission number<input id="su" autocomplete="username"></label><label>Password<input id="sp" type="password" autocomplete="current-password"></label>
+<button class="btn" type="submit">Log in</button><p class="le" id="sle" role="alert"></p></form></div></section>
+
+<section class="pg" data-v="admin-login"><div class="w"><form class="lg" id="al" novalidate><p>For school staff only.</p>
+<label>Username<input id="au" autocomplete="username"></label><label>Password<input id="ap" type="password" autocomplete="current-password"></label>
+<button class="btn" type="submit">Log in</button><p class="le" id="ale" role="alert"></p></form></div></section>
+
+<section class="pg" data-v="staff-login"><div class="w"><form class="lg" id="tl" novalidate><p>For the principal and teachers. The administrator creates your account.</p>
+<label>Username<input id="tu" autocomplete="username"></label><label>Password<input id="tp" type="password" autocomplete="current-password"></label>
+<button class="btn" type="submit">Log in</button><p class="le" id="tle" role="alert"></p></form></div></section>
+
+<section class="pg" data-v="documents"><div class="w"><p>Signed in as <b id="dwho"></b>. Choose a student, then upload or download documents.</p>
+<div id="adds" hidden><h3>Add a student login</h3><form class="lg" id="stf" novalidate style="max-width:520px"><div class="g2"><label>Admission number<input id="ni"></label><label>Password (6+ characters)<input id="nw" type="password" autocomplete="new-password"></label><label>Student name<input id="nm"></label><label>Class<input id="nc"></label></div><button class="btn" type="submit">Add student</button><p class="le" id="nme" role="status"></p></form></div>
+<h3>Upload a document</h3><form class="lg" id="uf" novalidate style="max-width:560px"><label>Student<select id="usid"></select></label>
+<div class="g2"><label>Type<select id="uty"><option>Marksheet</option><option>Admit card</option><option>Report card</option><option>Fee receipt</option><option>Certificate</option><option>Other</option></select></label><label>Title (for example, Half-yearly 2027)<input id="uti"></label></div>
+<label>File (PDF, JPG or PNG, up to 500 KB)<input id="ufl" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"></label>
+<button class="btn" type="submit">Upload</button><p class="le" id="ume" role="status"></p></form>
+<h3>Documents of the selected student</h3><p class="le" id="dme" role="alert"></p><div style="overflow-x:auto"><table><thead><tr><th>Type</th><th>Title</th><th>Uploaded by</th><th>Date</th><th></th></tr></thead><tbody id="dtb"></tbody></table></div><p id="dnn">No documents yet.</p>
+<p style="margin-top:20px"><button class="btn g" onclick="out()">Log out</button></p></div></section>
+
+<section class="pg" data-v="student-dashboard"><div class="w"><p>Welcome, <b id="sn"></b>.</p>
+<div class="cd"><div><b>Admission number</b><span id="sid"></span></div><div><b>Class</b><span id="scl"></span></div></div>
+<h3>My documents</h3><div style="overflow-x:auto"><table><thead><tr><th>Type</th><th>Title</th><th>Date</th><th></th></tr></thead><tbody id="sdb"></tbody></table></div><p id="snn">No documents yet. Marksheets and admit cards will appear here.</p>
+<h3>Recent notices</h3><ul><li>Annual sports day on 10 Jan.</li><li>Parent–teacher meeting on 24 Jan.</li><li>Exam datesheet is in the Download page.</li></ul>
+<p style="margin-top:20px"><button class="btn g" onclick="out()">Log out</button></p></div></section>
+
+<section class="pg" data-v="admin-dashboard"><div class="w"><p>Signed in as <b>Administrator</b>.</p>
+<div class="cd"><div><b>Applications received</b><span id="ac">0</span></div></div>
+<p style="margin:0 0 16px"><a class="btn" href="#documents">Student documents</a></p>
+<h3>Staff accounts (principal and teachers)</h3><form class="lg" id="sff" novalidate style="max-width:520px"><div class="g2"><label>Username<input id="sfi"></label><label>Password (6+ characters)<input id="sfw" type="password" autocomplete="new-password"></label><label>Full name<input id="sfn"></label><label>Role<select id="sfr"><option value="teacher">Teacher</option><option value="principal">Principal</option></select></label></div><button class="btn" type="submit">Add staff</button><p class="le" id="sfm" role="status"></p></form>
+<div style="overflow-x:auto"><table><thead><tr><th>Username</th><th>Name</th><th>Role</th><th></th></tr></thead><tbody id="sft"></tbody></table></div>
+<h3>Online admission applications</h3><div style="overflow-x:auto"><table><thead><tr><th>Application no.</th><th>Student</th><th>Class</th><th>Parent mobile</th></tr></thead><tbody id="ab"></tbody></table></div>
+<p id="nn">No applications yet. Submit one from the Online admission form.</p>
+<p style="margin-top:20px"><button class="btn g" onclick="out()">Log out</button></p></div></section>
+
+<section id="facilities" data-v="facilities"><div class="w">
+<h2>Facilities</h2>
+<ul class="fac">
+<li><h3>Smart classrooms</h3><p>Digital boards in every class from Class 3 upward.</p></li>
+<li><h3>Science and computer labs</h3><p>Physics, chemistry, biology and a networked computer lab.</p></li>
+<li><h3>Library</h3><p>A quiet reading hall with Hindi and English books.</p></li>
+<li><h3>Sports ground</h3><p>Cricket, football, athletics and yoga sessions.</p></li>
+<li><h3>School transport</h3><p>Buses on major routes with trained drivers and attendants.</p></li>
+<li><h3>Medical room</h3><p>First aid and a visiting doctor every week.</p></li>
+</ul>
+</div></section>
+
+<section id="contact" class="alt" data-v="contact"><div class="w two">
+<div>
+<h2>Contact us</h2>
+<p>Write to us about admissions, fees or a campus visit. The office replies within one working day.</p>
+<address>Sunrise Public School<br>Sector 0, Your Locality, City – 000000<br>Phone: 00000 00000<br>Email: office@yourschool.edu<br>Office hours: Monday to Saturday, 7:30 am to 3:00 pm</address>
+</div>
+<form id="f" novalidate>
+<label>Parent’s name<input id="n" autocomplete="name"></label>
+<label>Phone number<input id="p" type="tel" autocomplete="tel"></label>
+<label>Class for admission<select id="c"><option>KG</option><option>Class 1 to 5</option><option>Class 6 to 9</option><option>Class 11</option></select></label>
+<label>Message<textarea id="m"></textarea></label>
+<button class="btn" type="submit">Send enquiry</button>
+<p id="ok" role="status"></p>
+</form>
+</div></section>
+</main>
+
+<footer class="ft"><div class="w">
+<div><h3>Navigation</h3><ul><li><a href="#home">Home</a></li><li><a href="#school">About school</a></li><li><a href="#academics">Academics</a></li><li><a href="#online-admission">Online admission form</a></li><li><a href="#tc-status">TC status</a></li><li><a href="#download-center">Rules and regulations</a></li><li><a href="#facilities">Facilities</a></li><li><a href="#faculty">Faculty</a></li><li><a href="#courses">Courses</a></li><li><a href="#download-center">Download prospectus</a></li><li><a href="#download-center">Fee structure</a></li><li><a href="#contact">Contact us</a></li></ul></div>
+<div><h3>Reach us</h3><address>Sunrise Public School<br>Sector 0, Your Locality,<br>City – 000000 (State)<br>00000 00000 (7:30 am to 3:00 pm)<br>office@yourschool.edu</address></div>
+<div><h3>Get social</h3><div class="soc"><a href="#top" aria-label="Facebook">f</a><a href="#top" aria-label="Google">G+</a><a href="#top" aria-label="Twitter">t</a></div><small>© 2026 Sunrise Public School<br>Website last updated on 13/12/2026</small></div>
+</div></footer>
+<a class="fl s" id="fs" href="#student-login">Students login</a><a class="fl a" id="fa" href="#admin-login">Admin login</a><a class="fl t" id="ft" href="#staff-login">Staff login</a><a class="tp" href="#" onclick="scrollTo(0,0);return false" aria-label="Back to top">▲</a>
+<script>
+document.getElementById("f").addEventListener("submit",function(e){
+ e.preventDefault();
+ var o=document.getElementById("ok"),ok=document.getElementById("n").value.trim()&&document.getElementById("p").value.trim();
+ o.style.color=ok?"":"inherit";
+ o.textContent=ok?"Thank you. This demo form does not send anything yet.":"Please enter the parent’s name and phone number.";
+});
+var T={'online-admission':'Online admission form','student-login':'Student login','admin-login':'Admin login','student-dashboard':'Student dashboard','admin-dashboard':'Admin dashboard','staff-login':'Staff login','documents':'Student documents'},V=document.querySelectorAll('[data-v]'),L=document.querySelectorAll('nav a'),R=['home','school','academics','admission','facilities','faculty','courses','download-center','tc-status','gallery','contact','online-admission','student-login','admin-login','student-dashboard','admin-dashboard','staff-login','documents'];
+function go(){
+ var r=location.hash.slice(1),t=document.getElementById('pt');if(R.indexOf(r)<0)r='home';
+ if((r=='student-dashboard'&&U!='s')||(r=='admin-dashboard'&&U!='a')||(r=='documents'&&'apt'.indexOf(U||'x')<0)){location.hash=r=='admin-dashboard'?'#admin-login':r=='documents'?'#staff-login':'#student-login';return}
+ if(r=='admin-dashboard'){rows();staffList()}if(r=='documents')dinit();if(r=='student-dashboard')sdocs();
+ V.forEach(function(e){e.hidden=e.dataset.v.split(' ').indexOf(r)<0});
+ L.forEach(function(a){if(a.getAttribute('href')=='#'+r){a.setAttribute('aria-current','page');t.textContent=a.textContent}else a.removeAttribute('aria-current')});
+ if(T[r])t.textContent=T[r];
+ document.title=(r=='home'?'':t.textContent+' | ')+'Sunrise Public School';
+ scrollTo(0,0);
+}
+addEventListener('hashchange',go);go();
+var af=document.getElementById('af'),P=af.querySelectorAll('.stp'),S=af.querySelectorAll('#pgs li'),n=0;
+function $(i){return document.getElementById(i)}
+var co='<option value="">Select</option>';['KG',1,2,3,4,5,6,7,8,9,11].forEach(function(c){co+='<option>'+(c=='KG'?c:'Class '+c)+'</option>'});$('cls').innerHTML=co;
+$('cls').addEventListener('change',function(){var k=this.value=='Class 11';$('stw').hidden=!k;$('str').required=k});
+af.addEventListener('submit',function(e){e.preventDefault()});
+function sum(){var d=$('sum'),k=$('cls').value,docs=[].map.call(af.querySelectorAll('[name=doc]:checked'),function(c){return c.value}).join(', ')||'None ticked';d.textContent='';
+ [['Student',$('sname').value],['Date of birth',$('dob').value],['Gender',$('gen').value],['Class',k+(k=='Class 11'&&$('str').value?' ('+$('str').value+')':'')],['Father',$('fn').value],['Mother',$('mn').value],['Mobile',$('ph').value],['Email',$('em').value||'–'],['Address',$('ad').value+', '+$('ct').value+' – '+$('pn').value+', '+$('stt').value],['Previous school',$('ps').value||'–'],['Documents ready',docs]].forEach(function(r){var a=document.createElement('dt'),b=document.createElement('dd');a.textContent=r[0];b.textContent=r[1];d.appendChild(a);d.appendChild(b)})}
+function show(){P.forEach(function(p,i){p.classList.toggle('on',i==n)});S.forEach(function(s,i){s.className=i<n?'dn':i==n?'on':''});$('bk').style.visibility=n?'visible':'hidden';$('nx').textContent=n==4?'Submit application':'Next';$('ae').textContent='';if(n==4)sum()}
+function ok(){var bad=0;P[n].querySelectorAll('[required]').forEach(function(f){var g=f.type=='checkbox'?f.checked:!!f.value.trim();if(g&&f.id=='ph')g=/^\d{10}$/.test(f.value.replace(/\s/g,''));if(g&&f.id=='pn')g=/^\d{6}$/.test(f.value.trim());f.setAttribute('aria-invalid',!g);if(!g)bad++});$('ae').textContent=bad?'Please fill the marked fields correctly (mobile: 10 digits, PIN code: 6 digits).':'';return !bad}
+$('nx').onclick=function(){if(!ok())return;if(n<4){n++;show();scrollTo(0,0);return}var b=$('nx'),v=function(i){return $(i).value.trim()};b.disabled=true;call('POST','/api/applications',{name:v('sname'),dob:v('dob'),gender:v('gen'),cls:v('cls'),stream:v('str'),fn:v('fn'),mn:v('mn'),ph:v('ph'),em:v('em'),ad:v('ad'),ct:v('ct'),pn:v('pn'),stt:v('stt'),ps:v('ps'),pp:v('pp'),docs:[].map.call(af.querySelectorAll('[name=doc]:checked'),function(c){return c.value})}).then(function(d){af.hidden=true;$('no').textContent=d.no;$('dmn').hidden=!LM;$('done').hidden=false;scrollTo(0,0)}).catch(function(x){$('ae').textContent=x.message}).then(function(){b.disabled=false})};
+$('bk').onclick=function(){if(n){n--;show();scrollTo(0,0)}};
+var API='',TK='',U=null,WHO='',WID='',LM=false,LOC={admin:null,apps:[],students:{},staff:{},docs:{},files:{}};
+try{var s0=JSON.parse(localStorage.getItem('sps_local'));if(s0)for(var k0 in s0)LOC[k0]=s0[k0]}catch(e){}
+function lsave(){try{localStorage.setItem('sps_local',JSON.stringify(LOC))}catch(e){}}
+function lmode(){LM=true;$('lm').hidden=false}
+function call(m,p,b){
+ if(LM)return loc(m,p,b);
+ return fetch(API+p,{method:m,headers:{'Content-Type':'application/json','Authorization':'Bearer '+TK,'X-Token':TK},body:b?JSON.stringify(b):undefined}).then(function(r){return r.json().then(function(d){if(!r.ok)throw new Error(d.error||'Something went wrong.');return d},function(){throw 0})},function(){throw 0}).catch(function(x){if(x===0){lmode();return loc(m,p,b)}throw x})
+}
+function loc(m,p,b){return new Promise(function(ok,no){
+ var bad=function(t){no(new Error(t))},T=function(v,n){return typeof v=='string'?v.trim().slice(0,n||200):''},q={},z=p.split('?');p=z[0];(z[1]||'').split('&').forEach(function(kv){var w=kv.split('=');q[w[0]]=decodeURIComponent(w[1]||'')});b=b||{};
+ var A=TK=='local-a',st=TK.indexOf('local-t:')==0?LOC.staff[TK.slice(8)]:null,S=TK.indexOf('local-s:')==0?LOC.students[TK.slice(8)]:null,F=A||!!st,P=A||(!!st&&st.role=='principal');
+ if(p=='/api/login'){var id=T(b.id,60),pw=T(b.password,100);
+  if(b.role=='admin'){if(!LOC.admin&&id&&pw){LOC.admin={id:id,pw:pw};lsave()}if(LOC.admin&&id.toLowerCase()==LOC.admin.id.toLowerCase()&&pw==LOC.admin.pw)return ok({token:'local-a',name:'Administrator',id:'admin'})}
+  else if(b.role=='staff'){var x=LOC.staff[id.toLowerCase()];if(x&&x.pw==pw)return ok({token:'local-t:'+x.id,name:x.name,role:x.role,id:x.id})}
+  else{var s=LOC.students[id.toUpperCase()];if(s&&s.pw==pw)return ok({token:'local-s:'+s.id,name:s.name,id:s.id})}
+  return bad('Wrong ID or password. (Demo mode: accounts exist only on the device where they were created.)')}
+ if(p=='/api/applications'&&m=='POST'){var a={};['name','dob','gender','cls','stream','fn','mn','ph','em','ad','ct','pn','stt','ps','pp'].forEach(function(k){a[k]=T(b[k],k=='ad'?300:120)});
+  if(!a.name||!a.dob||!a.gender||!a.cls||!a.fn||!a.mn||!a.ad||!a.ct||!a.stt||!/^\d{10}$/.test(a.ph.replace(/\s/g,''))||!/^\d{6}$/.test(a.pn))return bad('Please fill all required fields correctly.');
+  a.no='SPS'+new Date().getFullYear()+String(LOC.apps.length+1).padStart(4,'0');LOC.apps.push(a);lsave();return ok({no:a.no})}
+ if(p=='/api/applications'){if(!A)return bad('Please log in.');return ok(LOC.apps.map(function(a){return{no:a.no,name:a.name,cls:a.cls+(a.stream?' ('+a.stream+')':''),ph:a.ph}}))}
+ if(p=='/api/staff'){if(!A)return bad('Only the administrator can manage staff.');
+  if(m=='GET')return ok(Object.keys(LOC.staff).map(function(k){var x=LOC.staff[k];return{id:x.id,name:x.name,role:x.role}}));
+  var i2=T(b.id,30).toLowerCase();if(b.action=='delete'){delete LOC.staff[i2];lsave();return ok({ok:1})}
+  var w2=T(b.password,100),n2=T(b.name,100);if(!/^[a-z0-9._-]{3,30}$/.test(i2))return bad('Username: 3 to 30 letters, numbers, dot, dash or underscore.');
+  if(w2.length<6||!n2||['principal','teacher'].indexOf(b.role)<0)return bad('Enter name, role and a password of 6 or more characters.');
+  LOC.staff[i2]={id:i2,name:n2,role:b.role,pw:w2};lsave();return ok({ok:1})}
+ if(p=='/api/students'){
+  if(m=='GET'){if(!F)return bad('Not allowed.');return ok(Object.keys(LOC.students).sort().map(function(k){var x=LOC.students[k];return{id:x.id,name:x.name,cls:x.cls}}))}
+  if(!P)return bad('Not allowed.');var i=T(b.id,40).toUpperCase(),w=T(b.password,100),n=T(b.name,100);if(!i||w.length<6||!n)return bad('Enter admission number, name and a password of 6 or more characters.');LOC.students[i]={id:i,name:n,cls:T(b.cls,40),pw:w};lsave();return ok({ok:1})}
+ if(p=='/api/docs'||p=='/api/file'){
+  if(!F&&!S)return bad(TK?'Not allowed.':'Please log in.');
+  var sid=S?S.id:T(m=='GET'?q.sid:b.sid,40).toUpperCase(),L=LOC.docs[sid]||[];
+  if(p=='/api/file'){var f=L.filter(function(d){return d.id==q.id})[0];if(!f)return bad('Document not found.');return ok({name:f.fn,mime:f.mime,data:LOC.files[f.id]})}
+  if(m=='GET')return ok(L.slice().reverse());
+  if(!F)return bad('Not allowed.');
+  if(b.action=='delete'){var d=L.filter(function(x){return x.id==b.id})[0];if(!d)return bad('Document not found.');if(!P&&d.by!=st.id)return bad('Teachers can delete only their own uploads.');LOC.docs[sid]=L.filter(function(x){return x.id!=d.id});delete LOC.files[d.id];lsave();return ok({ok:1})}
+  var ti=T(b.title,100),da=typeof b.data=='string'?b.data:'';
+  if(!LOC.students[sid])return bad('Choose a valid student.');
+  if(!ti||['application/pdf','image/jpeg','image/png'].indexOf(b.mime)<0||!da||da.length>700000)return bad('Add a title and a PDF, JPG or PNG file under 500 KB.');
+  var id3=Math.random().toString(16).slice(2,12);
+  (LOC.docs[sid]=L).push({id:id3,sid:sid,type:['Marksheet','Admit card','Report card','Fee receipt','Certificate'].indexOf(b.type)<0?'Other':b.type,title:ti,fn:T(b.name,80).replace(/[^\w.\- ]/g,'_')||'file',mime:b.mime,at:new Date().toISOString(),by:A?'admin':st.id,byName:A?'Administrator':st.name});
+  LOC.files[id3]=da;lsave();return ok({ok:1})}
+ if(p=='/api/me'){if(!S)return bad('Not allowed.');return ok({id:S.id,name:S.name,cls:S.cls})}
+ bad('Not found.')})}
+function setFl(){var s=$('fs'),a=$('fa'),t=$('ft'),f='pt'.indexOf(U||'x')>=0;s.textContent=U=='s'?'My dashboard':'Students login';s.href=U=='s'?'#student-dashboard':'#student-login';a.textContent=U=='a'?'Admin panel':'Admin login';a.href=U=='a'?'#admin-dashboard':'#admin-login';t.textContent=f?'Documents':'Staff login';t.href=f?'#documents':'#staff-login'}
+function rows(){call('GET','/api/applications').then(function(A){var b=$('ab');b.textContent='';A.forEach(function(x){var tr=document.createElement('tr');[x.no,x.name,x.cls,x.ph].forEach(function(v){var td=document.createElement('td');td.textContent=v;tr.appendChild(td)});b.appendChild(tr)});$('ac').textContent=A.length;$('nn').hidden=A.length>0}).catch(function(){out()})}
+function login(f,k,u,p,e){f.addEventListener('submit',function(ev){ev.preventDefault();call('POST','/api/login',{role:{s:'student',a:'admin',t:'staff'}[k],id:$(u).value,password:$(p).value}).then(function(d){TK=d.token;U=k=='t'?d.role.charAt(0):k;WHO=d.name;WID=d.id;$(e).textContent='';$(p).value='';setFl();if(k=='s'){$('sn').textContent=d.name;return call('GET','/api/me').then(function(m){$('sid').textContent=m.id;$('scl').textContent=m.cls||'–'})}}).then(function(){location.hash=k=='s'?'#student-dashboard':k=='a'?'#admin-dashboard':'#documents'}).catch(function(x){$(e).textContent=x.message})})}
+login($('sl'),'s','su','sp','sle');login($('al'),'a','au','ap','ale');login($('tl'),'t','tu','tp','tle');
+$('stf').addEventListener('submit',function(e){e.preventDefault();call('POST','/api/students',{id:$('ni').value,password:$('nw').value,name:$('nm').value,cls:$('nc').value}).then(function(){$('nme').textContent='Student added.';$('stf').reset();dinit()}).catch(function(x){$('nme').textContent=x.message})});
+function out(){U=null;TK='';WHO='';WID='';setFl();location.hash='#home';if(NEWV)setTimeout(function(){location.reload()},60)}
+var ROLE={a:'Administrator',p:'Principal',t:'Teacher'};
+function tr(b,cells,btns){var r=document.createElement('tr'),d;cells.forEach(function(v){d=document.createElement('td');d.textContent=v;r.appendChild(d)});d=document.createElement('td');btns.forEach(function(x){var e=document.createElement('button');e.type='button';e.className='btn g';e.style.cssText='padding:6px 12px;font-size:.85rem;margin-right:6px';e.textContent=x[0];e.onclick=x[1];d.appendChild(e)});r.appendChild(d);b.appendChild(r)}
+function dl(d){var s=atob(d.data),u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([u],{type:d.mime}));a.download=d.name;document.body.appendChild(a);a.click();a.remove()}
+function getf(sid,id){call('GET','/api/file?sid='+encodeURIComponent(sid)+'&id='+id).then(dl).catch(function(x){alert2(x.message)})}
+function alert2(t){var e=$('dme');if(e)e.textContent=t}
+function sdocs(){call('GET','/api/docs').then(function(L){var b=$('sdb');b.textContent='';L.forEach(function(x){tr(b,[x.type,x.title,String(x.at).slice(0,10)],[['Download',function(){getf(x.sid,x.id)}]])});$('snn').hidden=L.length>0}).catch(function(){})}
+function dinit(){$('dwho').textContent=WHO+' ('+ROLE[U]+')';$('adds').hidden=U=='t';call('GET','/api/students').then(function(S){var s=$('usid'),v=s.value;s.textContent='';S.forEach(function(x){var o=document.createElement('option');o.value=x.id;o.textContent=x.id+' \u2013 '+x.name+(x.cls?' ('+x.cls+')':'');s.appendChild(o)});if(v)s.value=v;dlist()}).catch(function(x){alert2(x.message)})}
+function dlist(){var sid=$('usid').value,b=$('dtb');b.textContent='';if(!sid){$('dnn').hidden=false;return}call('GET','/api/docs?sid='+encodeURIComponent(sid)).then(function(L){L.forEach(function(x){var bt=[['Download',function(){getf(sid,x.id)}]];if(U!='t'||x.by==WID)bt.push(['Delete',function(){if(this.dataset.c!='1'){this.dataset.c='1';this.textContent='Confirm delete';return}call('POST','/api/docs',{action:'delete',sid:sid,id:x.id}).then(dlist).catch(function(e){alert2(e.message)})}]);tr(b,[x.type,x.title,x.byName,String(x.at).slice(0,10)],bt)});$('dnn').hidden=L.length>0})}
+function staffList(){call('GET','/api/staff').then(function(L){var b=$('sft');b.textContent='';L.forEach(function(x){tr(b,[x.id,x.name,x.role],[['Remove',function(){if(this.dataset.c!='1'){this.dataset.c='1';this.textContent='Confirm remove';return}call('POST','/api/staff',{action:'delete',id:x.id}).then(staffList)}]])})}).catch(function(){})}
+$('usid').addEventListener('change',dlist);
+$('sff').addEventListener('submit',function(e){e.preventDefault();call('POST','/api/staff',{id:$('sfi').value,password:$('sfw').value,name:$('sfn').value,role:$('sfr').value}).then(function(){$('sfm').textContent='Staff account added.';$('sff').reset();staffList()}).catch(function(x){$('sfm').textContent=x.message})});
+$('uf').addEventListener('submit',function(e){e.preventDefault();var m=$('ume'),f=$('ufl').files[0],sid=$('usid').value;
+ if(!sid||!$('uti').value.trim()||!f){m.textContent='Choose a student, add a title and pick a file.';return}
+ if(f.size>512000){m.textContent='File is too big. Keep it under 500 KB.';return}
+ var fr=new FileReader();fr.onload=function(){call('POST','/api/docs',{sid:sid,type:$('uty').value,title:$('uti').value,name:f.name,mime:f.type,data:String(fr.result).split(',')[1]}).then(function(){m.textContent='Uploaded.';$('uf').reset();$('usid').value=sid;dlist()}).catch(function(x){m.textContent=x.message})};fr.readAsDataURL(f)});
+show();
+document.getElementById('tf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('tr').textContent=document.getElementById('an').value.trim()?'Demo only: connect this form to your school records to show the real status.':'Please enter the admission number.'});
+var NEWV=false,DIRTY=false,E0=null;
+document.addEventListener('input',function(){DIRTY=true},true);
+function rlok(){try{var t=+sessionStorage.getItem('sps_rl')||0;if(Date.now()-t<6e5)return false;sessionStorage.setItem('sps_rl',String(Date.now()));return true}catch(e){return false}}
+function upd(){NEWV=true;if(!U&&!DIRTY&&rlok()){location.reload();return}$('nv').hidden=false}
+function chk(){if(location.protocol=='file:'||document.hidden)return;
+ fetch(location.pathname,{method:'HEAD',cache:'no-store'}).then(function(r){if(!r.ok)return;var e=r.headers.get('ETag')||'',l=r.headers.get('Last-Modified')||'',s=e+'|'+l;if(s=='|')return;
+  if(E0===null){E0=s;var a=Date.parse(l),d=Date.parse(document.lastModified);if(a&&d&&a-d>2000)upd();return}
+  if(s!=E0)upd()}).catch(function(){})}
+setTimeout(chk,800);setInterval(chk,60000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)chk()});addEventListener('focus',chk);addEventListener('online',chk);
+addEventListener('hashchange',function(){if(NEWV&&!U&&!DIRTY&&rlok())location.reload()});
+</script>
+</body>
+</html>
